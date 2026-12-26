@@ -1,7 +1,7 @@
 # Table of contents
 
 * [Puffo DEX](README.md)
-* [Open Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/)
+* [Open Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html)
 * [Puffo CPMM features](protocol-features.md)
 * [Puffo DEX glossary](glossary.md)
 

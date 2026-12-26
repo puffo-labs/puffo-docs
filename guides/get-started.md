@@ -9,7 +9,7 @@ To swap tokens or provide liquidity on Puffo DEX, connect an Aptos wallet and ch
 ## 1. Wallet and network
 
 1. Install an Aptos wallet that supports Fungible Assets, such as Petra or OKX.
-2. [Open Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/) and set your wallet to the target network (testnet or mainnet).
+2. [Open Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html) and set your wallet to the target network (testnet or mainnet).
 3. Keep a small **APT** balance for gas. A swap requires the input asset. Adding liquidity requires both assets.
 
 If you run an IPFS gateway, [copy the Puffo DEX IPNS name and build your own URL](ipfs.md).

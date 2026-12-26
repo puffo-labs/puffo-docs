@@ -4,7 +4,7 @@ description: "在 Puffo DEX 兑换 FA 和 DFA 代币，了解单跳与多跳路�
 
 # 在 Aptos 上兑换代币
 
-打开 [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/)，选择「兑换」。
+打开 [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html)，选择「兑换」。
 
 ## 步骤
 

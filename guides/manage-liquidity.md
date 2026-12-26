@@ -6,7 +6,7 @@ description: "Create a liquidity pool on Aptos, add both assets to receive LP to
 
 A pool holds two assets. The LP token represents a holder’s share of the pool balances. **The pool address is the FA metadata address of that pool’s LP token.**
 
-Open [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/) and select **Pools**. For programmatic calls, see [Integrate CPMM](../developers/integration.md).
+Open [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html) and select **Pools**. For programmatic calls, see [Integrate CPMM](../developers/integration.md).
 
 ## Create a pool or add liquidity
 

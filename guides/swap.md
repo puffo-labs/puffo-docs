@@ -4,7 +4,7 @@ description: "Swap FA and DFA tokens on Puffo DEX. Compare single-hop and multi-
 
 # Swap tokens on Aptos
 
-Open [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/) and select **Swap**.
+Open [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html) and select **Swap**.
 
 ## Steps
 

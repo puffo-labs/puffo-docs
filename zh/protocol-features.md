@@ -36,4 +36,4 @@ Move 脚本或模块可在同一笔交易内借出一侧或两侧资产，完成
 
 ## 使用方式
 
-在 [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/) 中可查看报价、设置滑点、选择路径和管理仓位。结算一律由链上 `router` 与 `swap` 完成。见[快速开始](guides/get-started.md)。
+在 [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html) 中可查看报价、设置滑点、选择路径和管理仓位。结算一律由链上 `router` 与 `swap` 完成。见[快速开始](guides/get-started.md)。

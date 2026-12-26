@@ -6,7 +6,7 @@ description: "在 Puffo DEX 创建 Aptos 资金池，存入两种资产获得 LP
 
 一个资金池持有两种资产。LP 代币代表持有人对池余额的份额。**池地址即该池 LP 的 FA 元数据地址。**
 
-打开 [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/)，选择「资金池」。程序调用见[集成 CPMM](../developers/integration.md)。
+打开 [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html)，选择「资金池」。程序调用见[集成 CPMM](../developers/integration.md)。
 
 ## 创建资金池或添加流动性
 

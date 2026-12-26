@@ -36,4 +36,4 @@ Any address may call `sync` to write live vault balances into the cached reserve
 
 ## Usage
 
-Use [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/) to check quotes, set slippage, choose routes, and manage positions. Settlement is always performed by on-chain `router` and `swap`. See [Get started](guides/get-started.md).
+Use [Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html) to check quotes, set slippage, choose routes, and manage positions. Settlement is always performed by on-chain `router` and `swap`. See [Get started](guides/get-started.md).

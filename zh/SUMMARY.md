@@ -1,7 +1,7 @@
 # 目录
 
 * [Puffo DEX](README.md)
-* [打开 Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/)
+* [打开 Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html)
 * [Puffo CPMM 协议功能](protocol-features.md)
 * [Puffo DEX 术语表](glossary.md)
 

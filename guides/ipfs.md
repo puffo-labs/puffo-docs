@@ -4,7 +4,7 @@ description: "Copy the Puffo DEX IPNS name and open the app through the default 
 
 # Access Puffo DEX via IPFS and IPNS
 
-[Open Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/) in your browser. No IPFS installation is required. If the default link is unavailable or you prefer your own gateway, copy the **Puffo DEX IPNS name** below.
+[Open Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html) in your browser. No IPFS installation is required. If the default link is unavailable or you prefer your own gateway, copy the **Puffo DEX IPNS name** below.
 
 ```text
 k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc
@@ -15,7 +15,7 @@ k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc
 If your gateway supports IPNS subdomains, copy the URL below and replace `gateway.example.com` with your gateway’s hostname. Keep the name and the `.ipns.` segment intact.
 
 ```text
-https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.gateway.example.com/
+https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.gateway.example.com/index.html
 ```
 
 For example, replacing `gateway.example.com` with `inbrowser.link` gives you the default link. Before connecting your wallet, check the full IPNS name and gateway hostname. Use a gateway you run or trust.
@@ -25,12 +25,12 @@ For example, replacing `gateway.example.com` with `inbrowser.link` gives you the
 If your local Kubo node is running and its gateway supports IPNS subdomains on `localhost:8080`, open the following URL in your browser. Replace `8080` if your gateway uses a different port.
 
 ```text
-http://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.localhost:8080/
+http://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.localhost:8080/index.html
 ```
 
 ### Path gateways
 
-Some gateways accept `https://gateway.example.com/ipns/<name>/`. Without a redirect to a dedicated subdomain, sites share a browser origin and the app may show a blank page if files under `/assets/` fail to load. Use the subdomain format above for the DEX.
+Some gateways accept `https://gateway.example.com/ipns/<name>/index.html`. Without a redirect to a dedicated subdomain, sites share a browser origin and the app may show a blank page if files under `/assets/` fail to load. Use the subdomain format above for the DEX.
 
 ## How IPFS and IPNS work together
 
@@ -43,7 +43,7 @@ Some gateways accept `https://gateway.example.com/ipns/<name>/`. Without a redir
 If your browser or client supports `ipns://`, you can open this address directly.
 
 ```text
-ipns://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc/
+ipns://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc/index.html
 ```
 
 To check which release your local node resolves, run this [Kubo command](https://docs.ipfs.tech/reference/kubo/cli/#ipfs-name-resolve). The returned `/ipfs/<CID>` path identifies that release.

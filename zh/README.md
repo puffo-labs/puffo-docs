@@ -4,7 +4,7 @@ description: "在 Puffo DEX 兑换代币、创建资金池和管理流动性。�
 
 # Puffo DEX — Aptos 去中心化交易所
 
-[打开 Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/) · [快速开始](guides/get-started.md) · [协议功能](protocol-features.md) · [Aptos DEX 集成指南](developers/integration.md) · [English](../README.md)
+[打开 Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html) · [快速开始](guides/get-started.md) · [协议功能](protocol-features.md) · [Aptos DEX 集成指南](developers/integration.md) · [English](../README.md)
 
 Puffo DEX 是 Aptos 上的去中心化交易所。任何人都可以连接 Aptos 钱包，兑换代币、创建资金池或提供流动性，无需许可。
 

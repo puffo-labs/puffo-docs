@@ -4,7 +4,7 @@ description: "Swap tokens and create liquidity pools on Puffo DEX. Integrate the
 
 # Puffo DEX — Decentralized Exchange on Aptos
 
-[Open Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/) · [Get started](guides/get-started.md) · [Protocol features](protocol-features.md) · [Aptos DEX integration](developers/integration.md) · [中文文档](zh/README.md)
+[Open Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html) · [Get started](guides/get-started.md) · [Protocol features](protocol-features.md) · [Aptos DEX integration](developers/integration.md) · [中文文档](zh/README.md)
 
 Puffo DEX is a permissionless decentralized exchange on Aptos. Anyone can swap tokens, create liquidity pools, or provide liquidity from an Aptos wallet.
 

@@ -9,7 +9,7 @@ description: "连接 Aptos 钱包，选择主网或测试网，核对资产地�
 ## 1. 准备钱包与网络
 
 1. 安装支持 Fungible Asset 的 Aptos 钱包（例如 Petra、OKX）。
-2. [打开 Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/)，将钱包网络切换到目标网络（测试网或主网）。
+2. [打开 Puffo DEX](https://k51qzi5uqu5djrpvtb6oz8gkx160af6jqyh3fmvkmdhbxuqtm50xpbxg5aehxc.ipns.inbrowser.link/index.html)，将钱包网络切换到目标网络（测试网或主网）。
 3. 账户中保留少量 **APT** 用于支付 Gas。兑换需要支付资产；添加流动性需要两侧资产。
 
 如果你有自己的 IPFS 网关，可[复制 Puffo DEX 的 IPNS 名称并按示例拼接网址](ipfs.md)。
